@@ -1,12 +1,11 @@
 {
  "config": {
   "storeName": "FORCE",
-  "whatsapp": "+56983122718",
-  "currency": "$",
-  "bannerTitle": "",
+  "bannerTitle": "Forc",
   "bannerText": "Elige tus prendas y envía tu pedido directo por WhatsApp a tu asesor de ventas ",
-  "promo": "Por mayor de 3 del mismo producto, envío a todas las regiones por la empresa de su preferencia ",
-  "unitPrices": true,
+  "theme": {
+   "preset": "dorado"
+  },
   "categories": [
    "Hombre",
    "Mujer",
@@ -23,10 +22,13 @@
     "number": "56949910914"
    }
   ],
-  "theme": {
-   "preset": "custom",
-   "accent": "#ff8648"
-  }
+  "promo": "Por mayor de 3 del mismo producto, envío a todas las regiones por la empresa de su preferencia ",
+  "unitPrices": true,
+  "whatsapp": "+56983122718",
+  "currency": "$",
+  "logo": "",
+  "cover": "fotos/portada-mx10wbbw.jpg",
+  "socials": []
  },
  "products": [
   {
