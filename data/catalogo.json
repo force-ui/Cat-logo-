@@ -28,9 +28,94 @@
   "currency": "$",
   "logo": "",
   "cover": "fotos/portada-mx10wbbw.jpg",
-  "socials": []
+  "badges": [
+   "Nuevo",
+   "Oferta",
+   "Liquidación",
+   "Más vendido"
+  ],
+  "socialList": [],
+  "sizeCharts": [
+   {
+    "id": "c1",
+    "name": "Tabla de tallas",
+    "note": "Medidas en cm. Pueden variar 1 o 2 cm.",
+    "cols": [
+     "Talla",
+     "Pecho",
+     "Largo",
+     "Manga"
+    ],
+    "rows": [
+     [
+      "S",
+      "",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "",
+      "",
+      ""
+     ],
+     [
+      "XL",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "heroPos": "center",
+  "heroImg": "",
+  "heroBtn": "Ver colección"
  },
  "products": [
+  {
+   "id": "pmx2jkv83",
+   "soldOut": false,
+   "name": "Polo",
+   "code": "",
+   "price": 5000,
+   "dozen": 0,
+   "pack": 0,
+   "packQty": 0,
+   "minU": 3,
+   "dozenQty": 12,
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "category": "Hombre",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "Celeste"
+   ],
+   "badge": "",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": "",
+   "desc": "",
+   "imgs": [
+    "fotos/pmx2jkv83-mx2jkz9q-0.jpg"
+   ],
+   "imgCol": [
+    "Celeste"
+   ]
+  },
   {
    "id": "pmx10yri3",
    "soldOut": false,
@@ -65,7 +150,10 @@
    ],
    "imgCol": [
     ""
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true
   },
   {
    "id": "pmwzyvnzt",
@@ -95,7 +183,11 @@
    ],
    "imgCol": [
     "Negro"
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": ""
   },
   {
    "id": "pmvch2y4w",
@@ -134,7 +226,11 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "04"
   },
   {
    "id": "pmvbb9z2z",
@@ -173,7 +269,11 @@
    "imgCol": [
     "Negro",
     ""
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": ""
   },
   {
    "id": "pmvbagkoi",
@@ -207,7 +307,11 @@
    "imgCol": [
     "Gris",
     "Negro"
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "11"
   },
   {
    "id": "pmvafz1o5",
@@ -239,7 +343,11 @@
    "imgCol": [
     "",
     "Negro"
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "10"
   },
   {
    "id": "pmva3u6yd",
@@ -282,7 +390,11 @@
     "",
     "",
     ""
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "05"
   },
   {
    "id": "pmv9udlbm",
@@ -330,7 +442,11 @@
     "",
     "",
     ""
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": ""
   },
   {
    "id": "pmv9tqex1",
@@ -374,7 +490,11 @@
     "",
     "",
     ""
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": ""
   },
   {
    "id": "pmv8yzpdh",
@@ -409,7 +529,11 @@
    "imgCol": [
     "Azul marino",
     "Gris oscuro"
-   ]
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": ""
   }
  ]
 }
