@@ -5,12 +5,12 @@
   "bannerText": "Elige tus prendas y envía tu pedido directo por WhatsApp a tu asesor de ventas ",
   "theme": {
    "on": true,
-   "preset": "negro",
-   "bg": "#ffffff",
-   "fg": "#111111",
-   "btn": "#111111",
-   "accent": "#d93a07",
-   "hero": "#111111"
+   "preset": "dorado",
+   "bg": "#fbf8f1",
+   "fg": "#1c1710",
+   "btn": "#1c1710",
+   "accent": "#9a6f00",
+   "hero": "#1c1710"
   },
   "categories": [
    "Hombre",
@@ -218,8 +218,8 @@
    "soldOut": false,
    "name": "SECADO RAPIDO HOMBRE CARGO COD. 04",
    "price": 10500,
-   "dozen": 9500,
-   "pack": 9300,
+   "dozen": 10000,
+   "pack": 9500,
    "packQty": 48,
    "minU": 3,
    "dozenQty": 12,
@@ -254,7 +254,11 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "04"
+   "code": "04",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   },
   {
    "id": "pmvbb9z2z",
