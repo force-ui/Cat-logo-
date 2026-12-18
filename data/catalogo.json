@@ -4,7 +4,13 @@
   "bannerTitle": "Forc",
   "bannerText": "Elige tus prendas y envía tu pedido directo por WhatsApp a tu asesor de ventas ",
   "theme": {
-   "preset": "dorado"
+   "on": true,
+   "preset": "negro",
+   "bg": "#ffffff",
+   "fg": "#111111",
+   "btn": "#111111",
+   "accent": "#d93a07",
+   "hero": "#111111"
   },
   "categories": [
    "Hombre",
@@ -79,6 +85,52 @@
   "heroBtn": "Ver colección"
  },
  "products": [
+  {
+   "id": "pmxsg3ts4",
+   "soldOut": false,
+   "name": "SECADO RAPIDO CARGO HOMBRE",
+   "code": "2565-1",
+   "price": 10.5,
+   "dozen": 9.5,
+   "pack": 9.3,
+   "packQty": 60,
+   "minU": 3,
+   "dozenQty": 12,
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "category": "Hombre",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+   ],
+   "colors": [
+    "Verde militar",
+    "Beige",
+    "Gris",
+    "Negro"
+   ],
+   "badge": "Nuevo",
+   "chart": "",
+   "titleColor": "",
+   "low": false,
+   "lowText": "",
+   "desc": "MARCA BLUE MOUNTAIN • MATERIAL SECADO RAPIDO • TALLAJE NORMAL • REGULADOR Y DESMONTABLE • LOGO BORDADO",
+   "imgs": [
+    "fotos/pmxsg3ts4-mxsg3v3k-0.jpg",
+    "fotos/pmxsg3ts4-mxsg3v3k-1.jpg",
+    "fotos/pmxsg3ts4-mxsg3v3k-2.jpg"
+   ],
+   "imgCol": [
+    "",
+    "",
+    ""
+   ]
+  },
   {
    "id": "pmxsfod3w",
    "soldOut": false,
