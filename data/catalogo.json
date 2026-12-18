@@ -80,80 +80,52 @@
  },
  "products": [
   {
-   "id": "pmx2jkv83",
+   "id": "pmxsfod3w",
    "soldOut": false,
-   "name": "Polo",
+   "name": "CONJUNTO HOMBRE",
    "code": "",
-   "price": 5000,
-   "dozen": 0,
+   "price": 28000,
+   "dozen": 26000,
    "pack": 0,
    "packQty": 0,
    "minU": 3,
    "dozenQty": 12,
    "midType": "docena",
-   "midSur": true,
+   "midSur": false,
    "midEleg": true,
    "category": "Hombre",
    "sizes": [
-    "S",
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ],
    "colors": [
-    "Celeste"
+    "Beige",
+    "Blanco",
+    "Negro",
+    "Turquesa"
    ],
    "badge": "",
    "chart": "c1",
    "titleColor": "",
    "low": false,
    "lowText": "",
-   "desc": "",
+   "desc": "MATERIAL DE CORTAVIENTO, CON MALLA POR INTERIOR • TALLAJE REDUCIDO • PRODUCTO PERUANO",
    "imgs": [
-    "fotos/pmx2jkv83-mx2jkz9q-0.jpg"
+    "fotos/pmxsfod3w-mxsfoecs-0.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-1.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-2.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-3.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-4.jpg"
    ],
    "imgCol": [
-    "Celeste"
-   ]
-  },
-  {
-   "id": "pmx10yri3",
-   "soldOut": false,
-   "name": "POLAR",
-   "price": 10000,
-   "dozen": 9000,
-   "pack": 8000,
-   "packQty": 48,
-   "minU": 3,
-   "dozenQty": 12,
-   "paq": 0,
-   "paqQty": 0,
-   "paqMode": "surtido",
-   "dozenMode": "surtido",
-   "code": "566",
-   "lowStock": false,
-   "stockN": 0,
-   "titleColor": "#5c0701",
-   "badgeColor": "",
-   "category": "Hombre",
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL"
-   ],
-   "colors": [],
-   "badge": "",
-   "desc": "GHH",
-   "imgs": [
-    "fotos/pmx10yri3-mx10ysvr-0.jpg"
-   ],
-   "imgCol": [
+    "",
+    "",
+    "",
+    "",
     ""
-   ],
-   "midType": "docena",
-   "midSur": true,
-   "midEleg": true
+   ]
   },
   {
    "id": "pmwzyvnzt",
