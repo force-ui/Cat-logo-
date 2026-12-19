@@ -80,6 +80,62 @@
  },
  "products": [
   {
+   "id": "pmxtqsw9x",
+   "soldOut": false,
+   "name": "CAMISA SECADO RAPIDO HOMBRE",
+   "price": 11000,
+   "dozen": 10000,
+   "pack": 9500,
+   "packQty": 80,
+   "minU": 3,
+   "dozenQty": 12,
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "code": "20261",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": "",
+   "category": "Hombre",
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    "Negro",
+    "Café",
+    "Azul",
+    "Gris oscuro"
+   ],
+   "badge": "",
+   "desc": "MATERIAL SECADO RAPIDO • RESPIRADOR EN LA ESPALDA • TALLAJE COMPLETO",
+   "imgs": [
+    "fotos/pmxtqsw9x-mxtqsxsw-0.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-1.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-2.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-3.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-4.jpg"
+   ],
+   "imgCol": [
+    "Gris oscuro",
+    "",
+    "",
+    "",
+    "Gris oscuro"
+   ],
+   "thumbs": {
+    "fotos/pmxtqsw9x-mxtqsxsw-0.jpg": "fotos/pmxtqsw9x-mxtqsxsw-0-t.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-1.jpg": "fotos/pmxtqsw9x-mxtqsxsw-1-t.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-2.jpg": "fotos/pmxtqsw9x-mxtqsxsw-2-t.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-3.jpg": "fotos/pmxtqsw9x-mxtqsxsw-3-t.jpg",
+    "fotos/pmxtqsw9x-mxtqsxsw-4.jpg": "fotos/pmxtqsw9x-mxtqsxsw-4-t.jpg"
+   }
+  },
+  {
    "id": "pmxtpkhnb",
    "soldOut": false,
    "name": "CONJUNTO CORTAVIENTO NIKE",
