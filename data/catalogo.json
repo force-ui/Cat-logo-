@@ -80,6 +80,62 @@
  },
  "products": [
   {
+   "id": "pmxtpkhnb",
+   "soldOut": false,
+   "name": "CONJUNTO CORTAVIENTO NIKE",
+   "price": 28000,
+   "dozen": 26000,
+   "pack": 0,
+   "packQty": 0,
+   "minU": 3,
+   "dozenQty": 12,
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "code": "",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": "",
+   "category": "Hombre",
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    "Beige",
+    "Gris oscuro",
+    "Negro",
+    "Gris claro"
+   ],
+   "badge": "",
+   "desc": "MATERIAL DE CORTAVIENTO • IMPERMEABLE • GORRO DESMONTABLE • LOGO BORDADO • TALLAJE REDUCIDO",
+   "imgs": [
+    "fotos/pmxtpkhnb-mxtpkj3l-0.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-1.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-2.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-3.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-4.jpg"
+   ],
+   "imgCol": [
+    "Beige",
+    "Beige",
+    "Gris oscuro",
+    "Negro",
+    ""
+   ],
+   "thumbs": {
+    "fotos/pmxtpkhnb-mxtpkj3l-0.jpg": "fotos/pmxtpkhnb-mxtpkj3l-0-t.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-1.jpg": "fotos/pmxtpkhnb-mxtpkj3l-1-t.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-2.jpg": "fotos/pmxtpkhnb-mxtpkj3l-2-t.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-3.jpg": "fotos/pmxtpkhnb-mxtpkj3l-3-t.jpg",
+    "fotos/pmxtpkhnb-mxtpkj3l-4.jpg": "fotos/pmxtpkhnb-mxtpkj3l-4-t.jpg"
+   }
+  },
+  {
    "id": "pmxsg3ts4",
    "soldOut": false,
    "name": "SECADO RAPIDO CARGO HOMBRE",
@@ -512,7 +568,8 @@
     "fotos/pmv9udlbm-mwzyvt6a-2.jpg": "fotos/pmv9udlbm-mwzyvt6a-2-t.jpg",
     "fotos/pmv9udlbm-mwzyvt6a-3.jpg": "fotos/pmv9udlbm-mwzyvt6a-3-t.jpg",
     "fotos/pmv9udlbm-mwzyvt6a-4.jpg": "fotos/pmv9udlbm-mwzyvt6a-4-t.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-5.jpg": "fotos/pmv9udlbm-mwzyvt6a-5-t.jpg"
+    "fotos/pmv9udlbm-mwzyvt6a-5.jpg": "fotos/pmv9udlbm-mwzyvt6a-5-t.jpg",
+    "fotos/pmv9udlbm-mwzyvt6a-6.jpg": "fotos/pmv9udlbm-mwzyvt6a-6-t.jpg"
    }
   },
   {
@@ -566,7 +623,8 @@
     "fotos/pmv9tqex1-mwzyvt6a-0.jpg": "fotos/pmv9tqex1-mwzyvt6a-0-t.jpg",
     "fotos/pmv9tqex1-mwzyvt6a-1.jpg": "fotos/pmv9tqex1-mwzyvt6a-1-t.jpg",
     "fotos/pmv9tqex1-mwzyvt6a-2.jpg": "fotos/pmv9tqex1-mwzyvt6a-2-t.jpg",
-    "fotos/pmv9tqex1-mwzyvt6a-3.jpg": "fotos/pmv9tqex1-mwzyvt6a-3-t.jpg"
+    "fotos/pmv9tqex1-mwzyvt6a-3.jpg": "fotos/pmv9tqex1-mwzyvt6a-3-t.jpg",
+    "fotos/pmv9tqex1-mwzyvt6a-4.jpg": "fotos/pmv9tqex1-mwzyvt6a-4-t.jpg"
    }
   },
   {
