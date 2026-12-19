@@ -162,7 +162,9 @@
     "Verde militar",
     "Beige",
     "Gris",
-    "Negro"
+    "Negro",
+    "Gris oscuro",
+    "Crema"
    ],
    "badge": "Nuevo",
    "chart": "",
@@ -171,9 +173,9 @@
    "lowText": "",
    "desc": "MARCA BLUE MOUNTAIN • MATERIAL SECADO RAPIDO • TALLAJE NORMAL • REGULADOR Y DESMONTABLE • LOGO BORDADO",
    "imgs": [
-    "fotos/pmxsg3ts4-mxsg3v3k-0.jpg",
-    "fotos/pmxsg3ts4-mxsg3v3k-1.jpg",
-    "fotos/pmxsg3ts4-mxsg3v3k-2.jpg"
+    "fotos/pmxsg3ts4-mxtpnotj-0.jpg",
+    "fotos/pmxsg3ts4-mxtpnotj-1.jpg",
+    "fotos/pmxsg3ts4-mxtpnotj-2.jpg"
    ],
    "imgCol": [
     "",
@@ -183,8 +185,18 @@
    "thumbs": {
     "fotos/pmxsg3ts4-mxsg3v3k-0.jpg": "fotos/pmxsg3ts4-mxsg3v3k-0-t.jpg",
     "fotos/pmxsg3ts4-mxsg3v3k-1.jpg": "fotos/pmxsg3ts4-mxsg3v3k-1-t.jpg",
-    "fotos/pmxsg3ts4-mxsg3v3k-2.jpg": "fotos/pmxsg3ts4-mxsg3v3k-2-t.jpg"
-   }
+    "fotos/pmxsg3ts4-mxsg3v3k-2.jpg": "fotos/pmxsg3ts4-mxsg3v3k-2-t.jpg",
+    "fotos/pmxsg3ts4-mxtpnotj-0.jpg": "fotos/pmxsg3ts4-mxtpnotj-0-t.jpg",
+    "fotos/pmxsg3ts4-mxtpnotj-1.jpg": "fotos/pmxsg3ts4-mxtpnotj-1-t.jpg",
+    "fotos/pmxsg3ts4-mxtpnotj-2.jpg": "fotos/pmxsg3ts4-mxtpnotj-2-t.jpg"
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "lowStock": false,
+   "stockN": 0,
+   "badgeColor": ""
   },
   {
    "id": "pmxsfod3w",
