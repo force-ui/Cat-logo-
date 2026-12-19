@@ -4,13 +4,7 @@
   "bannerTitle": "Forc",
   "bannerText": "Elige tus prendas y envía tu pedido directo por WhatsApp a tu asesor de ventas ",
   "theme": {
-   "on": true,
-   "preset": "dorado",
-   "bg": "#fbf8f1",
-   "fg": "#1c1710",
-   "btn": "#1c1710",
-   "accent": "#9a6f00",
-   "hero": "#1c1710"
+   "preset": "dorado"
   },
   "categories": [
    "Hombre",
@@ -33,7 +27,7 @@
   "whatsapp": "+56983122718",
   "currency": "$",
   "logo": "",
-  "cover": "fotos/portada-mx10wbbw.jpg",
+  "cover": "fotos/portada-mxtosbhn.jpg",
   "badges": [
    "Nuevo",
    "Oferta",
@@ -129,7 +123,12 @@
     "",
     "",
     ""
-   ]
+   ],
+   "thumbs": {
+    "fotos/pmxsg3ts4-mxsg3v3k-0.jpg": "fotos/pmxsg3ts4-mxsg3v3k-0-t.jpg",
+    "fotos/pmxsg3ts4-mxsg3v3k-1.jpg": "fotos/pmxsg3ts4-mxsg3v3k-1-t.jpg",
+    "fotos/pmxsg3ts4-mxsg3v3k-2.jpg": "fotos/pmxsg3ts4-mxsg3v3k-2-t.jpg"
+   }
   },
   {
    "id": "pmxsfod3w",
@@ -177,7 +176,14 @@
     "",
     "",
     ""
-   ]
+   ],
+   "thumbs": {
+    "fotos/pmxsfod3w-mxsfoecs-0.jpg": "fotos/pmxsfod3w-mxsfoecs-0-t.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-1.jpg": "fotos/pmxsfod3w-mxsfoecs-1-t.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-2.jpg": "fotos/pmxsfod3w-mxsfoecs-2-t.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-3.jpg": "fotos/pmxsfod3w-mxsfoecs-3-t.jpg",
+    "fotos/pmxsfod3w-mxsfoecs-4.jpg": "fotos/pmxsfod3w-mxsfoecs-4-t.jpg"
+   }
   },
   {
    "id": "pmwzyvnzt",
@@ -211,7 +217,10 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": ""
+   "code": "",
+   "thumbs": {
+    "fotos/pmwzyvnzt-mwzyvt6a-0.jpg": "fotos/pmwzyvnzt-mwzyvt6a-0-t.jpg"
+   }
   },
   {
    "id": "pmvch2y4w",
@@ -258,7 +267,11 @@
    "chart": "c1",
    "titleColor": "",
    "low": false,
-   "lowText": ""
+   "lowText": "",
+   "thumbs": {
+    "fotos/pmvch2y4w-mwzyvt6a-0.jpg": "fotos/pmvch2y4w-mwzyvt6a-0-t.jpg",
+    "fotos/pmvch2y4w-mwzyvt6a-1.jpg": "fotos/pmvch2y4w-mwzyvt6a-1-t.jpg"
+   }
   },
   {
    "id": "pmvbb9z2z",
@@ -301,7 +314,11 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": ""
+   "code": "",
+   "thumbs": {
+    "fotos/pmvbb9z2z-mwzyvt6a-0.jpg": "fotos/pmvbb9z2z-mwzyvt6a-0-t.jpg",
+    "fotos/pmvbb9z2z-mwzyvt6a-1.jpg": "fotos/pmvbb9z2z-mwzyvt6a-1-t.jpg"
+   }
   },
   {
    "id": "pmvbagkoi",
@@ -339,7 +356,11 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "11"
+   "code": "11",
+   "thumbs": {
+    "fotos/pmvbagkoi-mwzyvt6a-0.jpg": "fotos/pmvbagkoi-mwzyvt6a-0-t.jpg",
+    "fotos/pmvbagkoi-mwzyvt6a-1.jpg": "fotos/pmvbagkoi-mwzyvt6a-1-t.jpg"
+   }
   },
   {
    "id": "pmvafz1o5",
@@ -375,7 +396,11 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "10"
+   "code": "10",
+   "thumbs": {
+    "fotos/pmvafz1o5-mwzyvt6a-0.jpg": "fotos/pmvafz1o5-mwzyvt6a-0-t.jpg",
+    "fotos/pmvafz1o5-mwzyvt6a-1.jpg": "fotos/pmvafz1o5-mwzyvt6a-1-t.jpg"
+   }
   },
   {
    "id": "pmva3u6yd",
@@ -422,7 +447,13 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "05"
+   "code": "05",
+   "thumbs": {
+    "fotos/pmva3u6yd-mwzyvt6a-0.jpg": "fotos/pmva3u6yd-mwzyvt6a-0-t.jpg",
+    "fotos/pmva3u6yd-mwzyvt6a-1.jpg": "fotos/pmva3u6yd-mwzyvt6a-1-t.jpg",
+    "fotos/pmva3u6yd-mwzyvt6a-2.jpg": "fotos/pmva3u6yd-mwzyvt6a-2-t.jpg",
+    "fotos/pmva3u6yd-mwzyvt6a-3.jpg": "fotos/pmva3u6yd-mwzyvt6a-3-t.jpg"
+   }
   },
   {
    "id": "pmv9udlbm",
@@ -474,7 +505,15 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": ""
+   "code": "",
+   "thumbs": {
+    "fotos/pmv9udlbm-mwzyvt6a-0.jpg": "fotos/pmv9udlbm-mwzyvt6a-0-t.jpg",
+    "fotos/pmv9udlbm-mwzyvt6a-1.jpg": "fotos/pmv9udlbm-mwzyvt6a-1-t.jpg",
+    "fotos/pmv9udlbm-mwzyvt6a-2.jpg": "fotos/pmv9udlbm-mwzyvt6a-2-t.jpg",
+    "fotos/pmv9udlbm-mwzyvt6a-3.jpg": "fotos/pmv9udlbm-mwzyvt6a-3-t.jpg",
+    "fotos/pmv9udlbm-mwzyvt6a-4.jpg": "fotos/pmv9udlbm-mwzyvt6a-4-t.jpg",
+    "fotos/pmv9udlbm-mwzyvt6a-5.jpg": "fotos/pmv9udlbm-mwzyvt6a-5-t.jpg"
+   }
   },
   {
    "id": "pmv9tqex1",
@@ -522,7 +561,13 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": ""
+   "code": "",
+   "thumbs": {
+    "fotos/pmv9tqex1-mwzyvt6a-0.jpg": "fotos/pmv9tqex1-mwzyvt6a-0-t.jpg",
+    "fotos/pmv9tqex1-mwzyvt6a-1.jpg": "fotos/pmv9tqex1-mwzyvt6a-1-t.jpg",
+    "fotos/pmv9tqex1-mwzyvt6a-2.jpg": "fotos/pmv9tqex1-mwzyvt6a-2-t.jpg",
+    "fotos/pmv9tqex1-mwzyvt6a-3.jpg": "fotos/pmv9tqex1-mwzyvt6a-3-t.jpg"
+   }
   },
   {
    "id": "pmv8yzpdh",
@@ -561,7 +606,11 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": ""
+   "code": "",
+   "thumbs": {
+    "fotos/pmv8yzpdh-mwzyvt6a-0.jpg": "fotos/pmv8yzpdh-mwzyvt6a-0-t.jpg",
+    "fotos/pmv8yzpdh-mwzyvt6a-1.jpg": "fotos/pmv8yzpdh-mwzyvt6a-1-t.jpg"
+   }
   }
  ]
 }
