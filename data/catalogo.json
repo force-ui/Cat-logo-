@@ -85,6 +85,58 @@
  },
  "products": [
   {
+   "id": "pmxv710cb",
+   "soldOut": false,
+   "name": "PANTALÓN BUSO BAGGY",
+   "price": 10000,
+   "dozen": 9000,
+   "pack": 8500,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "code": "",
+   "brand": "CONFECCIÓN NACIONAL",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": "",
+   "category": "Hombre",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "Negro",
+    "Gris",
+    "Verde botella",
+    "Azul marino",
+    "Pizarra"
+   ],
+   "badge": "",
+   "desc": "MATERIAL ALGODÓN SIN CARDA • TALLA GRANDE • LOGO BORDADO",
+   "imgs": [
+    "fotos/pmxv710cb-mxv71247-0.jpg",
+    "fotos/pmxv710cb-mxv71247-1.jpg",
+    "fotos/pmxv710cb-mxv71247-2.jpg"
+   ],
+   "imgCol": [
+    "",
+    "",
+    ""
+   ],
+   "thumbs": {
+    "fotos/pmxv710cb-mxv71247-0.jpg": "fotos/pmxv710cb-mxv71247-0-t.jpg",
+    "fotos/pmxv710cb-mxv71247-1.jpg": "fotos/pmxv710cb-mxv71247-1-t.jpg",
+    "fotos/pmxv710cb-mxv71247-2.jpg": "fotos/pmxv710cb-mxv71247-2-t.jpg"
+   }
+  },
+  {
    "id": "pmxtqsw9x",
    "soldOut": false,
    "name": "CAMISA SECADO RAPIDO HOMBRE",
