@@ -190,7 +190,8 @@
     "fotos/pmxtpkhnb-mxtpkj3l-2.jpg": "fotos/pmxtpkhnb-mxtpkj3l-2-t.jpg",
     "fotos/pmxtpkhnb-mxtpkj3l-3.jpg": "fotos/pmxtpkhnb-mxtpkj3l-3-t.jpg",
     "fotos/pmxtpkhnb-mxtpkj3l-4.jpg": "fotos/pmxtpkhnb-mxtpkj3l-4-t.jpg"
-   }
+   },
+   "brand": "CONFECCIÓN PERUANA"
   },
   {
    "id": "pmxsg3ts4",
@@ -251,12 +252,13 @@
    "dozenMode": "cliente",
    "lowStock": false,
    "stockN": 0,
-   "badgeColor": ""
+   "badgeColor": "",
+   "brand": "BLUE MOUNTAIN"
   },
   {
    "id": "pmxsfod3w",
    "soldOut": false,
-   "name": "CONJUNTO HOMBRE",
+   "name": "CONJUNTO CORTAVIENTO ADIDAS",
    "code": "",
    "price": 28000,
    "dozen": 26000,
@@ -306,7 +308,15 @@
     "fotos/pmxsfod3w-mxsfoecs-2.jpg": "fotos/pmxsfod3w-mxsfoecs-2-t.jpg",
     "fotos/pmxsfod3w-mxsfoecs-3.jpg": "fotos/pmxsfod3w-mxsfoecs-3-t.jpg",
     "fotos/pmxsfod3w-mxsfoecs-4.jpg": "fotos/pmxsfod3w-mxsfoecs-4-t.jpg"
-   }
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "CONFECCIÓN PERUANA",
+   "lowStock": false,
+   "stockN": 0,
+   "badgeColor": ""
   },
   {
    "id": "pmwzyvnzt",
