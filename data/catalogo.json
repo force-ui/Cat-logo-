@@ -358,7 +358,7 @@
   {
    "id": "pmvch2y4w",
    "soldOut": false,
-   "name": "SECADO RAPIDO HOMBRE CARGO COD. 04",
+   "name": "SECADO RAPIDO CARGO",
    "price": 10500,
    "dozen": 10000,
    "pack": 9500,
@@ -384,7 +384,7 @@
     "Verde militar"
    ],
    "badge": "",
-   "desc": "MARCA ÍDOLO, Bolsillos a los costados, desmontable, logo bordado",
+   "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • CARGO • TALLAJE NORMAL",
    "imgs": [
     "fotos/pmvch2y4w-mwzyvt6a-0.jpg",
     "fotos/pmvch2y4w-mwzyvt6a-1.jpg"
@@ -396,7 +396,7 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "04",
+   "code": "SG-04",
    "chart": "c1",
    "titleColor": "",
    "low": false,
@@ -404,7 +404,15 @@
    "thumbs": {
     "fotos/pmvch2y4w-mwzyvt6a-0.jpg": "fotos/pmvch2y4w-mwzyvt6a-0-t.jpg",
     "fotos/pmvch2y4w-mwzyvt6a-1.jpg": "fotos/pmvch2y4w-mwzyvt6a-1-t.jpg"
-   }
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "IDOLO",
+   "lowStock": false,
+   "stockN": 0,
+   "badgeColor": ""
   },
   {
    "id": "pmvbb9z2z",
