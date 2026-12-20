@@ -76,7 +76,11 @@
   ],
   "heroPos": "center",
   "heroImg": "fotos/portada-mxsgbj1h.jpg",
-  "heroBtn": "Ver colección"
+  "heroBtn": "Ver colección",
+  "colorHex": {
+   "verde hierba": "#082100",
+   "verde": "#0b1e00"
+  }
  },
  "products": [
   {
@@ -380,10 +384,8 @@
     "Beige",
     "Azul marino",
     "Gris",
-    "Verde botella",
-    "Verde militar",
-    "Gris oscuro",
-    "Celeste"
+    "Verde hierba",
+    "Verde"
    ],
    "badge": "",
    "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • CARGO • TALLAJE NORMAL",
@@ -587,12 +589,11 @@
    "colors": [
     "Negro",
     "Camel",
-    "Caqui",
-    "Verde botella",
-    "Verde militar",
-    "Azul marino",
+    "Beige",
     "Gris",
-    "Gris oscuro"
+    "Verde",
+    "Azul marino",
+    "Verde hierba"
    ],
    "badge": "",
    "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • LOGO BORDADO • TALLA NORMAL",
@@ -650,14 +651,13 @@
     "XL"
    ],
    "colors": [
-    "Camel",
     "Negro",
-    "Caqui",
+    "Camel",
+    "Beige",
     "Gris",
-    "Petróleo",
-    "Verde botella",
+    "Verde",
     "Azul marino",
-    "Gris oscuro"
+    "Verde hierba"
    ],
    "badge": "",
    "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • PINZAS EN LA PARTE DE ATRÁS • LOGO BORDADO • TALLA NORMAL",
@@ -715,15 +715,13 @@
     "XL"
    ],
    "colors": [
-    "Camel",
     "Caqui",
-    "Plomo",
-    "Azul marino",
-    "Verde militar",
+    "Beige",
     "Negro",
-    "Petróleo",
+    "Azul marino",
     "Gris",
-    "Gris oscuro"
+    "Verde hierba",
+    "Verde"
    ],
    "badge": "",
    "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • LOGO BORDADO • TALLA NORMAL",
