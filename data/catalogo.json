@@ -381,13 +381,15 @@
     "Azul marino",
     "Gris",
     "Verde botella",
-    "Verde militar"
+    "Verde militar",
+    "Gris oscuro",
+    "Celeste"
    ],
    "badge": "",
    "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • CARGO • TALLAJE NORMAL",
    "imgs": [
-    "fotos/pmvch2y4w-mwzyvt6a-0.jpg",
-    "fotos/pmvch2y4w-mwzyvt6a-1.jpg"
+    "fotos/pmvch2y4w-mxv6c52b-0.jpg",
+    "fotos/pmvch2y4w-mxv6c52b-1.jpg"
    ],
    "imgCol": [
     "",
@@ -403,7 +405,9 @@
    "lowText": "",
    "thumbs": {
     "fotos/pmvch2y4w-mwzyvt6a-0.jpg": "fotos/pmvch2y4w-mwzyvt6a-0-t.jpg",
-    "fotos/pmvch2y4w-mwzyvt6a-1.jpg": "fotos/pmvch2y4w-mwzyvt6a-1-t.jpg"
+    "fotos/pmvch2y4w-mwzyvt6a-1.jpg": "fotos/pmvch2y4w-mwzyvt6a-1-t.jpg",
+    "fotos/pmvch2y4w-mxv6c52b-0.jpg": "fotos/pmvch2y4w-mxv6c52b-0-t.jpg",
+    "fotos/pmvch2y4w-mxv6c52b-1.jpg": "fotos/pmvch2y4w-mxv6c52b-1-t.jpg"
    },
    "paq": 0,
    "paqQty": 0,
@@ -417,10 +421,10 @@
   {
    "id": "pmvbb9z2z",
    "soldOut": false,
-   "name": "CAMISA SECADO RAPIDO HOMBRE",
-   "price": 11000,
-   "dozen": 9500,
-   "pack": 9000,
+   "name": "CAMISA SECADO RAPIDO",
+   "price": 10500,
+   "dozen": 10000,
+   "pack": 9500,
    "packQty": 48,
    "minU": 3,
    "dozenQty": 12,
@@ -443,7 +447,7 @@
     "Beige"
    ],
    "badge": "",
-   "desc": "Marca ídolo, Secado rapido, transpirabilidad, bordado",
+   "desc": "MATERIAL SECADO RAPIDO • RESPIRADOR EN LA ESPALDA • TALLAJE NORMAL",
    "imgs": [
     "fotos/pmvbb9z2z-mwzyvt6a-0.jpg",
     "fotos/pmvbb9z2z-mwzyvt6a-1.jpg"
@@ -455,16 +459,25 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "",
+   "code": "SG-67",
    "thumbs": {
     "fotos/pmvbb9z2z-mwzyvt6a-0.jpg": "fotos/pmvbb9z2z-mwzyvt6a-0-t.jpg",
     "fotos/pmvbb9z2z-mwzyvt6a-1.jpg": "fotos/pmvbb9z2z-mwzyvt6a-1-t.jpg"
-   }
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "IDOLO",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": ""
   },
   {
    "id": "pmvbagkoi",
    "soldOut": false,
-   "name": "PANTALÓN BUSO RECTO COD 11",
+   "name": "PANTALÓN BUSO RECTO",
    "price": 6500,
    "dozen": 6000,
    "pack": 5800,
@@ -485,7 +498,7 @@
     "Azul marino"
    ],
    "badge": "",
-   "desc": "ALGODÓN, RECTO, BORDADO",
+   "desc": "MATERIAL ALGODON • LOGO BORDADO • TALLAJE NORMAL",
    "imgs": [
     "fotos/pmvbagkoi-mwzyvt6a-0.jpg",
     "fotos/pmvbagkoi-mwzyvt6a-1.jpg"
@@ -501,7 +514,16 @@
    "thumbs": {
     "fotos/pmvbagkoi-mwzyvt6a-0.jpg": "fotos/pmvbagkoi-mwzyvt6a-0-t.jpg",
     "fotos/pmvbagkoi-mwzyvt6a-1.jpg": "fotos/pmvbagkoi-mwzyvt6a-1-t.jpg"
-   }
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "CONFECCIÓN PERUANA",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": ""
   },
   {
    "id": "pmvafz1o5",
@@ -546,10 +568,10 @@
   {
    "id": "pmva3u6yd",
    "soldOut": false,
-   "name": "SECADO RAPIDO DE HOMBRE COD. 05",
+   "name": "SECADO RAPIDO DE HOMBRE",
    "price": 10000,
-   "dozen": 9000,
-   "pack": 8800,
+   "dozen": 9500,
+   "pack": 9000,
    "packQty": 48,
    "minU": 3,
    "dozenQty": 12,
@@ -569,15 +591,16 @@
     "Verde botella",
     "Verde militar",
     "Azul marino",
-    "Gris"
+    "Gris",
+    "Gris oscuro"
    ],
    "badge": "",
-   "desc": "desmontable, logo bordado, cierre lateral",
+   "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • LOGO BORDADO • TALLA NORMAL",
    "imgs": [
     "fotos/pmva3u6yd-mwzyvt6a-0.jpg",
-    "fotos/pmva3u6yd-mwzyvt6a-1.jpg",
-    "fotos/pmva3u6yd-mwzyvt6a-2.jpg",
-    "fotos/pmva3u6yd-mwzyvt6a-3.jpg"
+    "fotos/pmva3u6yd-mxv6c52b-1.jpg",
+    "fotos/pmva3u6yd-mxv6c52b-2.jpg",
+    "fotos/pmva3u6yd-mxv6c52b-3.jpg"
    ],
    "imgCol": [
     "",
@@ -588,21 +611,33 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "05",
+   "code": "SG-05",
    "thumbs": {
     "fotos/pmva3u6yd-mwzyvt6a-0.jpg": "fotos/pmva3u6yd-mwzyvt6a-0-t.jpg",
     "fotos/pmva3u6yd-mwzyvt6a-1.jpg": "fotos/pmva3u6yd-mwzyvt6a-1-t.jpg",
     "fotos/pmva3u6yd-mwzyvt6a-2.jpg": "fotos/pmva3u6yd-mwzyvt6a-2-t.jpg",
-    "fotos/pmva3u6yd-mwzyvt6a-3.jpg": "fotos/pmva3u6yd-mwzyvt6a-3-t.jpg"
-   }
+    "fotos/pmva3u6yd-mwzyvt6a-3.jpg": "fotos/pmva3u6yd-mwzyvt6a-3-t.jpg",
+    "fotos/pmva3u6yd-mxv6c52b-1.jpg": "fotos/pmva3u6yd-mxv6c52b-1-t.jpg",
+    "fotos/pmva3u6yd-mxv6c52b-2.jpg": "fotos/pmva3u6yd-mxv6c52b-2-t.jpg",
+    "fotos/pmva3u6yd-mxv6c52b-3.jpg": "fotos/pmva3u6yd-mxv6c52b-3-t.jpg"
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "IDOLO",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": ""
   },
   {
    "id": "pmv9udlbm",
    "soldOut": false,
-   "name": "SECADO RAPIDO DE MUJER CON CARGO",
-   "price": 10000,
-   "dozen": 9500,
-   "pack": 9300,
+   "name": "SECADO RAPIDO CARGO",
+   "price": 10500,
+   "dozen": 10000,
+   "pack": 9500,
    "packQty": 48,
    "minU": 3,
    "dozenQty": 12,
@@ -621,24 +656,17 @@
     "Gris",
     "Petróleo",
     "Verde botella",
-    "Azul marino"
+    "Azul marino",
+    "Gris oscuro"
    ],
    "badge": "",
-   "desc": "desmontable, con cargo, pinzas en la parte posterior y logo bordado",
+   "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • PINZAS EN LA PARTE DE ATRÁS • LOGO BORDADO • TALLA NORMAL",
    "imgs": [
     "fotos/pmv9udlbm-mwzyvt6a-0.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-1.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-2.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-3.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-4.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-5.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-6.jpg"
+    "fotos/pmvch2y4w-mxv6c52b-1.jpg",
+    "fotos/pmv9udlbm-mxv6c52b-2.jpg"
    ],
    "imgCol": [
-    "Gris",
-    "Negro",
-    "",
-    "Azul marino",
     "",
     "",
     ""
@@ -646,7 +674,7 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "",
+   "code": "SG-19",
    "thumbs": {
     "fotos/pmv9udlbm-mwzyvt6a-0.jpg": "fotos/pmv9udlbm-mwzyvt6a-0-t.jpg",
     "fotos/pmv9udlbm-mwzyvt6a-1.jpg": "fotos/pmv9udlbm-mwzyvt6a-1-t.jpg",
@@ -654,16 +682,27 @@
     "fotos/pmv9udlbm-mwzyvt6a-3.jpg": "fotos/pmv9udlbm-mwzyvt6a-3-t.jpg",
     "fotos/pmv9udlbm-mwzyvt6a-4.jpg": "fotos/pmv9udlbm-mwzyvt6a-4-t.jpg",
     "fotos/pmv9udlbm-mwzyvt6a-5.jpg": "fotos/pmv9udlbm-mwzyvt6a-5-t.jpg",
-    "fotos/pmv9udlbm-mwzyvt6a-6.jpg": "fotos/pmv9udlbm-mwzyvt6a-6-t.jpg"
-   }
+    "fotos/pmv9udlbm-mwzyvt6a-6.jpg": "fotos/pmv9udlbm-mwzyvt6a-6-t.jpg",
+    "fotos/pmvch2y4w-mxv6c52b-1.jpg": "fotos/pmvch2y4w-mxv6c52b-1-t.jpg",
+    "fotos/pmv9udlbm-mxv6c52b-2.jpg": "fotos/pmv9udlbm-mxv6c52b-2-t.jpg"
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "IDOLO",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": ""
   },
   {
    "id": "pmv9tqex1",
    "soldOut": false,
    "name": "SECADO RAPIDO DE MUJER",
-   "price": 9500,
-   "dozen": 9000,
-   "pack": 8800,
+   "price": 10000,
+   "dozen": 9500,
+   "pack": 9000,
    "packQty": 48,
    "minU": 3,
    "dozenQty": 12,
@@ -682,19 +721,19 @@
     "Azul marino",
     "Verde militar",
     "Negro",
-    "Petróleo"
+    "Petróleo",
+    "Gris",
+    "Gris oscuro"
    ],
    "badge": "",
-   "desc": "Desmontable, pinzas en la parte posterior, material de secado rápido, logo bordado",
+   "desc": "MATERIAL SECADO RAPIDO • DESMONTABLE • LOGO BORDADO • TALLA NORMAL",
    "imgs": [
-    "fotos/pmv9tqex1-mwzyvt6a-0.jpg",
-    "fotos/pmv9tqex1-mwzyvt6a-1.jpg",
-    "fotos/pmv9tqex1-mwzyvt6a-2.jpg",
-    "fotos/pmv9tqex1-mwzyvt6a-3.jpg",
-    "fotos/pmv9tqex1-mwzyvt6a-4.jpg"
+    "fotos/pmv9tqex1-mxv6c52b-0.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-1.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-2.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-3.jpg"
    ],
    "imgCol": [
-    "Azul marino",
     "",
     "",
     "",
@@ -703,14 +742,27 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "",
+   "code": "SG-17",
    "thumbs": {
     "fotos/pmv9tqex1-mwzyvt6a-0.jpg": "fotos/pmv9tqex1-mwzyvt6a-0-t.jpg",
     "fotos/pmv9tqex1-mwzyvt6a-1.jpg": "fotos/pmv9tqex1-mwzyvt6a-1-t.jpg",
     "fotos/pmv9tqex1-mwzyvt6a-2.jpg": "fotos/pmv9tqex1-mwzyvt6a-2-t.jpg",
     "fotos/pmv9tqex1-mwzyvt6a-3.jpg": "fotos/pmv9tqex1-mwzyvt6a-3-t.jpg",
-    "fotos/pmv9tqex1-mwzyvt6a-4.jpg": "fotos/pmv9tqex1-mwzyvt6a-4-t.jpg"
-   }
+    "fotos/pmv9tqex1-mwzyvt6a-4.jpg": "fotos/pmv9tqex1-mwzyvt6a-4-t.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-0.jpg": "fotos/pmv9tqex1-mxv6c52b-0-t.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-1.jpg": "fotos/pmv9tqex1-mxv6c52b-1-t.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-2.jpg": "fotos/pmv9tqex1-mxv6c52b-2-t.jpg",
+    "fotos/pmv9tqex1-mxv6c52b-3.jpg": "fotos/pmv9tqex1-mxv6c52b-3-t.jpg"
+   },
+   "paq": 0,
+   "paqQty": 0,
+   "paqMode": "surtido",
+   "dozenMode": "cliente",
+   "brand": "IDOLO",
+   "lowStock": false,
+   "stockN": 0,
+   "titleColor": "",
+   "badgeColor": ""
   },
   {
    "id": "pmv8yzpdh",
